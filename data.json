@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "Relay A1",
+    "protectionType": "overcurrent",
+    "settings": {
+      "current": 100,
+      "delay": 0.5
+    },
+    "status": "triggered",
+    "lastOperation": "2026-04-27T19:43:25.076Z",
+    "faultType": "ground",
+    "operationTime": 8,
+    "eventLog": [
+      {
+        "time": "2026-04-27T19:43:25.076Z",
+        "type": "trigger",
+        "fault": "ground",
+        "operationTime": 8
+      },
+      {
+        "time": "2026-04-27T19:43:25.410Z",
+        "type": "test",
+        "result": "ok"
+      }
+    ]
+  },
+  {
+    "id": 1777319003724,
+    "name": "qwe",
+    "protectionType": "qwe",
+    "settings": {},
+    "status": "armed",
+    "lastOperation": null,
+    "faultType": null,
+    "operationTime": null,
+    "eventLog": []
+  }
+]
